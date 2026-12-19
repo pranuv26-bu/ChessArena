@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="CGE" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/CGE" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/CGE" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+			<Add directory="D:/SFML/include" />
+		</Compiler>
+		<ResourceCompiler>
+			<Add directory="D:/SFML/include" />
+		</ResourceCompiler>
+		<Linker>
+			<Add library="D:/SFML/lib/libFLAC.a" />
+			<Add library="D:/SFML/lib/libFLACd.a" />
+			<Add library="D:/SFML/lib/libfreetype.a" />
+			<Add library="D:/SFML/lib/libfreetyped.a" />
+			<Add library="D:/SFML/lib/libharfbuzz.a" />
+			<Add library="D:/SFML/lib/libharfbuzzd.a" />
+			<Add library="D:/SFML/lib/libmbedcrypto.a" />
+			<Add library="D:/SFML/lib/libmbedcryptod.a" />
+			<Add library="D:/SFML/lib/libmbedtls.a" />
+			<Add library="D:/SFML/lib/libmbedtlsd.a" />
+			<Add library="D:/SFML/lib/libmbedx509.a" />
+			<Add library="D:/SFML/lib/libmbedx509d.a" />
+			<Add library="D:/SFML/lib/libogg.a" />
+			<Add library="D:/SFML/lib/liboggd.a" />
+			<Add library="D:/SFML/lib/libsfml-audio.a" />
+			<Add library="D:/SFML/lib/libsfml-audio-d.a" />
+			<Add library="D:/SFML/lib/libsfml-audio-s.a" />
+			<Add library="D:/SFML/lib/libsfml-audio-s-d.a" />
+			<Add library="D:/SFML/lib/libsfml-graphics.a" />
+			<Add library="D:/SFML/lib/libsfml-graphics-d.a" />
+			<Add library="D:/SFML/lib/libsfml-graphics-s.a" />
+			<Add library="D:/SFML/lib/libsfml-graphics-s-d.a" />
+			<Add library="D:/SFML/lib/libsfml-main.a" />
+			<Add library="D:/SFML/lib/libsfml-main-d.a" />
+			<Add library="D:/SFML/lib/libsfml-network.a" />
+			<Add library="D:/SFML/lib/libsfml-network-d.a" />
+			<Add library="D:/SFML/lib/libsfml-network-s.a" />
+			<Add library="D:/SFML/lib/libsfml-network-s-d.a" />
+			<Add library="D:/SFML/lib/libsfml-system.a" />
+			<Add library="D:/SFML/lib/libsfml-system-d.a" />
+			<Add library="D:/SFML/lib/libsfml-system-s.a" />
+			<Add library="D:/SFML/lib/libsfml-system-s-d.a" />
+			<Add library="D:/SFML/lib/libsfml-window.a" />
+			<Add library="D:/SFML/lib/libsfml-window-d.a" />
+			<Add library="D:/SFML/lib/libsfml-window-s.a" />
+			<Add library="D:/SFML/lib/libsfml-window-s-d.a" />
+			<Add library="D:/SFML/lib/libssh2.a" />
+			<Add library="D:/SFML/lib/libvorbis.a" />
+			<Add library="D:/SFML/lib/libvorbisd.a" />
+			<Add library="D:/SFML/lib/libvorbisenc.a" />
+			<Add library="D:/SFML/lib/libvorbisencd.a" />
+			<Add library="D:/SFML/lib/libvorbisfile.a" />
+			<Add library="D:/SFML/lib/libvorbisfiled.a" />
+			<Add directory="D:/SFML/lib" />
+		</Linker>
+		<Unit filename="Board.cpp" />
+		<Unit filename="Board.h" />
+		<Unit filename="Move.cpp" />
+		<Unit filename="Piece.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="move.h" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
